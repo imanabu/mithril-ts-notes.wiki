@@ -6,13 +6,13 @@ Various tidbits that clarify how TypeScript and Mithril. js can be used together
 
 * [Using With and Without Modules](https://github.com/imanabu/mithril-ts-notes/wiki/Using-Without-Modules)
 * [A Real TS Example for a Component](https://github.com/imanabu/mithril-ts-notes/blob/master/ExampleCompo.ts)
+* [m.withAttr() Deprecated or Removed? Now What?](https://github.com/imanabu/mithril-ts-notes/wiki/m.withAttr()-Removed,-Now-What%3F)
 * [Working with Mocha Testing](https://github.com/imanabu/mithril-ts-notes/wiki/Working-with-Mocha-Unit-Test)
 
 ## Working with Lifecycle Methods
 
 * Using [oninit]()
 * Using [oncreate](https://github.com/imanabu/mithril-ts-notes/wiki/Using-oncreate())
-* [m.withAttribute() Deprecated or Removed? Now What?](https://github.com/imanabu/mithril-ts-notes/wiki/m.withAttr()-Removed,-Now-What%3F)
 
 ## Vnode State
 
