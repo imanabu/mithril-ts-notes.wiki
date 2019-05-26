@@ -4,8 +4,8 @@ Various tidbits that clarify how TypeScript and Mithril. js can be used together
 
 ## Working with Lifecycle Methods
 
+* Using [oncreate](https://github.com/imanabu/mithril-ts-notes/wiki/Using-oncreate())
 * Using 
-* Using [oncreate]
 
 ## Application State
 
