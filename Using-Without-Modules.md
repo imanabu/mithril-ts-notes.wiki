@@ -5,9 +5,9 @@
 * Select the JavaScript target and set the module to "none"
 
 
-  {
-    "compilerOptions": {
-      /* Basic Options */
-      "target": "es5",
-      "module": "none"
-      ...
+    {
+      "compilerOptions": {
+        /* Basic Options */
+        "target": "es5",
+        "module": "none"
+        ...
