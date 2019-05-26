@@ -1,10 +1,10 @@
-# Welcome to the mithril-ts-notes wiki!
+# Welcome to My mithril-ts-notes Wiki!
 
 Various tidbits that clarify how TypeScript and Mithril. js can be used together.
 
 ## Working with Lifecycle Methods
 
-* Using [oninit]
+* Using 
 * Using [oncreate]
 
 ## Application State
