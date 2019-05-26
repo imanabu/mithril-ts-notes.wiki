@@ -7,10 +7,17 @@
 
 # Using Mithril and Typescript Without Node Modules
 
+While module based is great, non-module based has a big advantage of not requiring you to assemble 
+modules using `webpack` or `browserify`. That means when you edit the code and compile that single
+file and refresh the browser, you instantly have the update of the code! So relatively small project
+this might be the way to go.
+
 * For types use @types/mithril-global instead of @types/mithril
 * Note that `class` starts without `export`
-* It's absolutely important that you do not have any *import* or *export* statements in the code.
-  If you do, Typescript may warn you or compile the code as a module. 
+* It's absolutely important that you do not have any `import` or `export` statements in the code.
+  Typescript determines (along with the tsconfig.json) that a source is a module or not by looking at
+  the presence of `import` and `export`.
+  If you accidentally have `import` or `export` , Typescript may warn you or compile the code as a module. 
 * Create a tsconfig.json file specifically in the directory where you want this style, for example (/public/javascripts).
 * Select the JavaScript target and set the module to "none"
 
