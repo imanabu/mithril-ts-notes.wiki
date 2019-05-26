@@ -11,7 +11,7 @@ Various tidbits that clarify how TypeScript and Mithril. js can be used together
 
 * Using [oninit]()
 * Using [oncreate](https://github.com/imanabu/mithril-ts-notes/wiki/Using-oncreate())
-* [m.withAttribute() Deprecated or Removed? Now What?]()
+* [m.withAttribute() Deprecated or Removed? Now What?](https://github.com/imanabu/mithril-ts-notes/wiki/m.withAttr()-Removed,-Now-What%3F)
 
 ## Vnode State
 
