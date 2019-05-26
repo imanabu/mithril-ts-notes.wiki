@@ -16,6 +16,6 @@ Various tidbits that clarify how TypeScript and Mithril. js can be used together
 
 ## Vnode State
 
-Ever wondered why you could need <T> in ComponentClass declaration? Here is my explanation.
+Ever wondered why you might need <T> in ComponentClass declaration? Here is my explanation.
 
 * [Using VNode State and ClassCompnent T](https://github.com/imanabu/mithril-ts-notes/wiki/Using-VNode-State-and-ClassCompnent-T-)
