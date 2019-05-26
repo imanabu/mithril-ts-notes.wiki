@@ -5,7 +5,7 @@
 > easily omit the type parameter or specifically say *ClassComponet<any>* or *ClassComponent<{}>* (this is
 > required in non-module style).
 
-Each Vnode can have a property state and sthat state is delivered as "this".
+Each Vnode can have a property state and that state is delivered as "this" when other Vnodes are derived from it. For example, when a view() is called.
 
 > Note "this" only works with a full function and not with an arrow function like () => {}.
 
@@ -24,6 +24,4 @@ If you do as above when the view() is called and provided you have created a fun
 
     public view(n: m.Vnode<INameAndPhone>) {
         const my = this;
-
-
 
