@@ -6,5 +6,5 @@ If you look the signature of oninit() call,
 
     oninit?(vnode: Vnode<A, this>): any;
 
-The type of Vnode is Vnode<A, this>. And the key importance of this is that Vnode<> type *does not contain* "dom" as a member as opposed to VnodeDOM<> type. And the type specifies the type of "state" you can assign or access.
+The type of Vnode is Vnode<A, this>. And the key importance of this is that Vnode<> type *does not contain* "dom" as a member as opposed to VnodeDOM<> type unlike [oncreate()](https://github.com/imanabu/mithril-ts-notes/wiki/Using-oncreate()) does. And the type specifies the type of "state" you can assign or access.
 
