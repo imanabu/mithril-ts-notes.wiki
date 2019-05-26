@@ -3,15 +3,15 @@
 ## Key Concepts
 
 * oncreate's Vnode is a VnodeDOM type. 
-* It does not have a .dom member, meaning you cannot capture a created DOM element with this call.
-* It provides vnode.attrs which is the attributes of enclosing element.
+* It (VnodeDOM) has a .dom member, meaning you can capture a created DOM element with this call.
+  In the example below "v" captures the attrs.id, attrs.onchange, attrs.style and attrs.value.
 
                     m("input[type=text]",
                         {
                             id: section + i.code,
                             onchange: this.onValueChange,
                             oncreate: (v: m.VnodeDOM<any, any>) => {
-                                debugger;
+                                my.input = v.dom;
                             },
                             style: "width:40px;",
                             value: i.value.toString(10)
