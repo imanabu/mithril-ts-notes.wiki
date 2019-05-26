@@ -2,8 +2,9 @@ Use the following formula,
 
 * Put ts-loader and ts-node in you dev dependencies
 * Also add mocha, node, assert and supertest (handy for REST API test designs) @types in your dev dependencies
-* The test script looks like below. I write all the test under test folder and always name then as something.test.ts. Actually I name then in number sequence like 100.db.spec.ts, 200.api.spec.ts etc so that 
-I can run tests effortlessly in sequence.
+* The script.test looks like below. I write all the test under test folder and always name then as something.test.ts. Actually I name then in number sequence like 100.db.spec.ts, 200.api.spec.ts etc so that 
+I can run tests effortlessly in sequence. But having ts-nodes/register will let you test and debug with generated
+typescript source maps.
 
       {
       "scripts": {
