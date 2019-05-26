@@ -1,6 +1,6 @@
 > Personally, I never had to rely on Vnode States. TypeScript and latest JS lets you do strictly Object Oriented
 > programming using Classes. You can simply create public and private values in the class and
-> directly access them as that object's state. However, in functional paradigm, the ability to associate
+> directly access them as that object's state and rely on closures. However, in functional paradigm, the ability to associate
 > the state data of the caller might become useful. If you are only interested in OO paradigm, you can
 > easily omit the type parameter or specifically say *ClassComponet<any>* or *ClassComponent<{}>* (this is
 > required in non-module style).
