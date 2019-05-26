@@ -1,5 +1,9 @@
-> Personally, using state in TypeScript class is not as useful since you can do a class based construct.
-> and just create class's public and private members. 
+> Personally, using state in TypeScript class is not as useful if you are doing strictly Object Oriented
+> programming using TypeScript Classes. You can simply create public and private values in the class and
+> directly access them as that object's state. However, in functional paradigm, the ability to associate
+> the state data of the caller might become useful. If you are only interested in OO paradigm, you can
+> easily omit the type parameter or specifically say *ClassComponet<any>* or *ClassComponent<{}>* (this is
+> required in non-module style).
 
 Each Vnode has the property state. So you could set up the state for the entire View's "this" value will be the state you assigned in oninit(). For example,
 
