@@ -4,7 +4,7 @@ Various tidbits that clarify how TypeScript and Mithril. js can be used together
 
 ## Using Mithril and Typescript
 
-* (Using without modules)
+* [Using Without Modules](Using without modules)
 
 ## Working with Lifecycle Methods
 
