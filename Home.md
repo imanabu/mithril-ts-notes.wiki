@@ -15,4 +15,4 @@ Various tidbits that clarify how TypeScript and Mithril. js can be used together
 
 Ever wondered why you could need <T> in ComponentClass declaration? Here is my explanation.
 
-* [](https://github.com/imanabu/mithril-ts-notes/wiki/Using-VNode-State-and-ClassCompnent-T-)
+* [Using VNode State and ClassCompnent T](https://github.com/imanabu/mithril-ts-notes/wiki/Using-VNode-State-and-ClassCompnent-T-)
