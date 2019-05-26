@@ -1,5 +1,5 @@
-> Personally, using state in TypeScript class is not as useful if you are doing strictly Object Oriented
-> programming using TypeScript Classes. You can simply create public and private values in the class and
+> Personally, I never had to rely on Vnode States. TypeScript and latest JS lets you do strictly Object Oriented
+> programming using Classes. You can simply create public and private values in the class and
 > directly access them as that object's state. However, in functional paradigm, the ability to associate
 > the state data of the caller might become useful. If you are only interested in OO paradigm, you can
 > easily omit the type parameter or specifically say *ClassComponet<any>* or *ClassComponent<{}>* (this is
