@@ -6,8 +6,7 @@
 * It does not have a .dom member, meaning you cannot capture a created DOM element with this call.
 * It provides vnode.attrs which is the attributes of enclosing element.
 
-
-     m("input[type=text]",
+                    m("input[type=text]",
                         {
                             id: section + i.code,
                             onchange: this.onValueChange,
@@ -17,7 +16,4 @@
                             style: "width:40px;",
                             value: i.value.toString(10)
                         }
-                    ),
-
-
-
+                    )
