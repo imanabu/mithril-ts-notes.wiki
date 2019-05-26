@@ -5,7 +5,11 @@
 > easily omit the type parameter or specifically say *ClassComponet<any>* or *ClassComponent<{}>* (this is
 > required in non-module style).
 
-Each Vnode has the property state. So you could set up the state for the entire View's "this" value will be the state you assigned in oninit(). For example,
+Each Vnode can have a property state and sthat state is delivered as "this".
+
+> Note "this" only works with a full function and not with an arrow function like () => {}.
+
+So you could set up the state for the entire View's "this" value will be the state you assigned in oninit(). For example,
 
 First you will create a ClassComponent like this;
 
