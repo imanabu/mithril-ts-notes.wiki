@@ -1,6 +1,6 @@
 When you are creating a new Vnode, meaning mostly you are creating a ComponentClass with a view(), you can add oninit() function and it will be called first time the ComponentClass's view is called. Of course anytime you create a Mithril element like m("input"), you can also add oninit() and oncreate() within that node.
 
-But the most confusing part of the signature for oninit() is what does it do?
+But the most confusing part of the signature for oninit() is  actually what the parameter passed to it does.
 
 If you look the signature of oninit() call,
 
