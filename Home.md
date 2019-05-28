@@ -19,7 +19,7 @@ Before you dive in further visit the [Mithril.js Document](https://mithril.js.or
 
 ## Working with Lifecycle Methods
 
-* Using [oninit]()
+* Using [oninit](https://github.com/imanabu/mithril-ts-notes/wiki/Using-oninit()-LifeCycle-Method)
 * Using [oncreate](https://github.com/imanabu/mithril-ts-notes/wiki/Using-oncreate())
 
 ## Vnode State
