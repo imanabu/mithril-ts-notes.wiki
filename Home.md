@@ -5,7 +5,7 @@ With it's simplicity, and with its @types declaration, always updated, you can l
 Mithril.js while coding in TypeScript. 
 
 Much of our web apps are implemented in Mithril.js with TypeScript. We like the combination because
-TypeScript allows us to take a full advantage of IDE driven type based coding, letting us implement 
+TypeScript allows us to take a full advantage of IDE driven type based coding with Visual Studios and IntelliJ, letting us implement 
 readable and maintainable code base.
 
 Before you dive in further visit the [Mithril.js Document](https://mithril.js.org/) first.
